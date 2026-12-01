@@ -30,11 +30,7 @@ case "$OS" in
         PLATFORM="darwin-${ARCH}"
         ;;
     linux)
-        if [ "$ARCH" != "amd64" ]; then
-            echo "Error: Linux builds are only available for amd64"
-            exit 1
-        fi
-        PLATFORM="linux-amd64"
+        PLATFORM="linux-${ARCH}"
         ;;
     *)
         echo "Error: Unsupported OS: $OS"
